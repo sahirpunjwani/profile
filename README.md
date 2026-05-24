@@ -1,2 +1,2 @@
-# curriculum-vitae_portfolio
-This is the CV and Porfolio for Sahir Jimmy Punjwani
+# sahirpunjwani.github.io
+# This is repo for cv etc.
