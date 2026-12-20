@@ -1,0 +1,125 @@
+{
+  "_readme": "Edit the values only. Keep the keys and the quotes. Lists can be any length. Use an empty \"\" to hide an optional value such as an image or a link.",
+
+  "site": {
+    "title": "Sahir Jimmy Punjwani – CEO of Zetatk",
+    "description": "I am a CEO and apart from that i'm a frontend devoloper whose goal is to provide useful tools for devolopers all at one place."
+  },
+
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "journey": "Journey",
+    "contact": "Contact"
+  },
+
+  "profile": {
+    "name": "Sahir Jimmy Punjwani",
+    "initials": "SJP",
+    "role": "CEO of Zetatk and a Frontend Devoloper",
+    "intro": "I’m a frontend developer passionate about building free, practical, and accessible tools that help developers and programmers work smarter. My goal is to simplify coding workflows, boost productivity, and make development sessions faster, easier, and more enjoyable.",
+    "photo": "",
+    "email": "sahir.punjwani@gmail.com",
+    "status": "Always eager to learn, grow, and explore new technologies!"
+  },
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/sahirpunjwani" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/sahir-punjwani" }
+  ],
+
+  "about": {
+    "heading": "About me",
+    "lead": "A hands-on builder passionate about writing clean, error-free code and crafting sharp, precise, and purposeful experiences. Focused on creating useful tools and engaging games that empower developers, programmers, and everyday users.",
+    "text": "My approach revolves around learning by building, keeping things simple and intuitive, understanding how systems work under the hood, and refining every detail until a project feels just right. I strive to turn this mindset into accessible, reliable, and error-free web tools and browser games that anyone can use and enjoy. Beyond coding, I enjoy exploring a variety of interests, from studying chess strategies and going for runs to practicing origami, creating custom 3D models, and experimenting with tabletop game ideas. I'm always curious, always creating, and always eager to learn something new.",
+    "skillsHeading": "Core skills and tools",
+    "skills": ["Leadership", "Web & Software Development", "Game Design & 3D Modeling", "Critical Thinking & Technical Skepticism", "Creative Worldbuilding & Writing", "UI/UX & Aesthetic Iteration"]
+  },
+
+  "projects": {
+    "heading": "Projects",
+    "subheading": "",
+    "items": [
+      {
+        "name": "Stylesite",
+        "summary": "A curated library of modern resources and tools designed to help developers build better, more modern websites.",
+        "details": "A curated library of modern resources and tools designed to help developers build better, more modern websites.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/stylesite",
+        "image": "appshot/stylesite.png"
+      },
+      {
+        "name": "Tryit Suite",
+        "summary": "An open-source collection of interactive try-it tools and code editors, bringing everything developers need to experiment, test, and build—all in one place.",
+        "details": "An open-source collection of interactive try-it tools and code editors, bringing everything developers need to experiment, test, and build—all in one place.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/tryit-suite",
+        "image": "appshot/tryit-suite.png"
+      },
+      {
+        "name": "Devclockify-Js",
+        "summary": "A lightweight, zero-dependency JavaScript clock utility library featuring a stopwatch, countdown timer, alarm, audio controls, and time formatters—all packed into a single file.",
+        "details": "A lightweight, zero-dependency JavaScript clock utility library featuring a stopwatch, countdown timer, alarm, audio controls, and time formatters—all packed into a single file.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/devclockify-js",
+        "image": "appshot/devclockify-js.png"
+      },
+      {
+        "name": "Devchess",
+        "summary": "A fully functional, responsive browser chess game built with HTML, CSS, and JS. Uses Chess.js for strict rule enforcement (castling, en passant, checkmate) and Chessboard.js for a sleek, interactive, and draggable UI.",
+        "details": "This is a fully functional, responsive browser chess game built with HTML, CSS, and JS. Uses Chess.js for strict rule enforcement (castling, en passant, checkmate) and Chessboard.js for a sleek, interactive, and draggable UI..",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/devchess",
+        "image": "appshot/devchess.png"
+      },
+      {
+        "name": "Valify-Js",
+        "summary": "An ultra-lightweight, zero-dependency JavaScript validation library for dates, times, CNIC, phone numbers, strong passwords, and web forms. Optimized for instant CDN use without any build steps.",
+        "details": "This is an ultra-lightweight, zero-dependency JavaScript validation library for dates, times, CNIC, phone numbers, strong passwords, and web forms. Optimized for instant CDN use without any build steps.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/Valifyjs",
+        "image": "appshot/valify-js.png"
+      },
+      {
+        "name": "Shadow Strike",
+        "summary": "You are the ultimate master assassin. Infiltrate a heavily guarded facility, navigate through the shadows, and eliminate guards from behind. But beware—if a guard spots you in their vision cone, it's game over. Use stealth, timing, and precision to clear the area and prove your mastery.",
+        "details": "You are the ultimate master assassin. Infiltrate a heavily guarded facility, navigate through the shadows, and eliminate guards from behind. But beware—if a guard spots you in their vision cone, it's game over. Use stealth, timing, and precision to clear the area and prove your mastery.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/shadow-strike",
+        "image": "appshot/shadow-strike.png"
+      }
+    ]
+  },
+
+  "certifications": {
+    "heading": "Certifications & credentials",
+    "subheading": "Each one can be verified with its issuer.",
+    "items": [
+      { "badge": "1", "name": "Google Workspace Ultimate Course", "issuer": "Udemy", "year": "2021", "credentialId": "UC-395c11f5-99cc-486f-9da8-099976413336", "verifyUrl": "https://ude.my/UC-395c11f5-99cc-486f-9da8-099976413336", "color": "#4d7c6f", "image": "certificates/G-suit.jpg" },
+      { "badge": "2", "name": "Gmail Productivity Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-cc1944ab-ceaf-48f4-a200-78b2535b0a90", "verifyUrl": "https://ude.my/UC-cc1944ab-ceaf-48f4-a200-78b2535b0a90", "color": "#8a7a5c", "image": "certificates/Gmail Productivity Ultimate Course.jpg" },
+      { "badge": "3", "name": "Google Docs Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-92e9ba5c-caec-4e62-986b-adb4f38c1ae1", "verifyUrl": "https://ude.my/UC-92e9ba5c-caec-4e62-986b-adb4f38c1ae1", "color": "#8a7a5c", "image": "certificates/Google Docs.jpg" },
+      { "badge": "4", "name": "Google Drive Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-373378e4-510e-49c6-b5d9-fd8e09d1d04b", "verifyUrl": "https://ude.my/UC-373378e4-510e-49c6-b5d9-fd8e09d1d04b", "color": "#8a7a5c", "image": "certificates/Google Drive Ultimate.jpg" },
+      { "badge": "5", "name": "Learn Google Forms", "issuer": "Udemy", "year": "2021","credentialId": "UC-429535bd-10e7-4561-8657-de53687c9508", "verifyUrl": "https://ude.my/UC-429535bd-10e7-4561-8657-de53687c9508", "color": "#8a7a5c", "image": "certificates/Google Forms.jpg" },
+      { "badge": "6", "name": "Foundation Tips to Master Microsoft Powerpoint!", "issuer": "Udemy", "year": "2023","credentialId": "UC-f9db0efc-5bf7-47de-adcd-bea42dadd3df", "verifyUrl": "https://ude.my/UC-f9db0efc-5bf7-47de-adcd-bea42dadd3df", "color": "#8a7a5c", "image": "certificates/Master Microsoft Powerpoint.png" },
+      { "badge": "7", "name": "Microsoft 365 Ultimate Guide", "issuer": "Udemy", "year": "2025","credentialId": "UC-9d50a992-70c4-48d8-a978-0cba084a9802", "verifyUrl": "https://ude.my/UC-9d50a992-70c4-48d8-a978-0cba084a9802", "color": "#8a7a5c", "image": "certificates/Microsoft 365 Ultimate.jpg" },
+      { "badge": "8", "name": "Time Management Master", "issuer": "Udemy", "year": "2022","credentialId": "UC-5f038c53-468f-4a92-884a-7817e8adb806", "verifyUrl": "https://ude.my/UC-5f038c53-468f-4a92-884a-7817e8adb806", "color": "#8a7a5c", "image": "certificates/Time Manegment Mastery.jpg" },
+      { "badge": "9", "name": "The Ultimate Python Guide For Beginners", "issuer": "Udemy", "year": "2023","credentialId": "UC-abdc1041-bf92-49ea-aff4-7717a0dd0a08", "verifyUrl": "https://ude.my/UC-abdc1041-bf92-49ea-aff4-7717a0dd0a08", "color": "#8a7a5c", "image": "certificates/Ultimate Python Beginers.jpg" }
+    ]
+  },
+
+  "journey": {
+    "heading": "Journey",
+    "items": [
+      { "role": "Frontend Devoloper", "company": "Independent", "years": "2019 to 2021", "summary": "New to Coding and Learning and testing projects." },
+      { "role": "Frontend Programmer", "company": "Independent", "years": "2021 to Present", "summary": "Created projects which helped me improve throughout the time." },
+      { "role": "CEO", "company": "Zetatk", "years": "2026 to Present", "summary": "The main goal is to provide free and helpful tools to devolopers and programmers which will make their coding sessions easier, faster and comfortable." }
+    ]
+  },
+
+  "contact": {
+    "heading": "Let’s make something calm.",
+    "text": "Tell me about the project, the people it’s for, and the timeline.",
+    "footerNote": "Built by hand with plain HTML, CSS and JavaScript."
+  }
+}

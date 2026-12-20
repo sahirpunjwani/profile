@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Name – Your Role</title>
+<meta name="description" content="Personal profile of Your Name.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234d7c6f'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js";try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#f6f5f0;--card:#fff;--tx:#1e293b;--mu:#64748b;--bd:#e2e4df;--ac:#4d7c6f;--ac2:rgba(77,124,111,.13);--gl:rgba(255,255,255,.72);--sh:0 1px 2px rgba(30,41,59,.05),0 10px 22px -10px rgba(30,41,59,.14),0 30px 60px -28px rgba(30,41,59,.22);--sh2:0 2px 4px rgba(30,41,59,.06),0 18px 34px -12px rgba(30,41,59,.2),0 46px 90px -30px rgba(30,41,59,.3);--e:cubic-bezier(.22,1,.36,1);color-scheme:light}
+[data-theme=dark]{--bg:#111315;--card:#181b1e;--tx:#e5e7eb;--mu:#9ca3af;--bd:#2a2e32;--ac:#6ee7b7;--ac2:rgba(110,231,183,.1);--gl:rgba(24,27,30,.72);--sh:0 1px 2px rgba(0,0,0,.4),0 10px 22px -10px rgba(0,0,0,.55),0 30px 60px -28px rgba(0,0,0,.7);--sh2:0 2px 4px rgba(0,0,0,.4),0 18px 34px -12px rgba(0,0,0,.65),0 46px 90px -30px rgba(0,0,0,.85);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:96px}
+html:has(dialog[open]){overflow:hidden}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:400;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,7vw,2.7rem);letter-spacing:-.03em;margin:16px 0 4px}
+h2{font-size:clamp(1.8rem,4vw,2.4rem)}
+h3{font-size:1.2rem;margin:16px 0 6px}
+p{max-width:62ch}
+.mu{color:var(--mu)}
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);background:var(--ac);opacity:.12}
+.o1{width:48vw;height:48vw;left:-12vw;top:-10vw}.o2{width:40vw;height:40vw;right:-10vw;top:30vh}.o3{width:44vw;height:44vw;left:20vw;bottom:-18vw}
+#halo{position:fixed;left:0;top:0;width:500px;height:500px;border-radius:50%;pointer-events:none;z-index:-1;opacity:0;background:radial-gradient(circle,var(--ac2),transparent 65%)}
+#ring{position:fixed;left:0;top:0;width:32px;height:32px;border:1px solid var(--ac);border-radius:50%;pointer-events:none;z-index:70;opacity:0}
+.mx #halo{opacity:1}.mx #ring{opacity:.65}
+#ring.hv{transform:scale(1.9);background:var(--ac2)}
+#bar{position:fixed;top:0;left:0;right:0;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:0 50%;z-index:30}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:4px;max-width:calc(100% - 20px);padding:5px;border:1px solid var(--bd);border-radius:999px;background:var(--gl);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:var(--sh)}
+#links{position:relative;display:flex;overflow-x:auto;scrollbar-width:none}
+#links::-webkit-scrollbar{display:none}
+#links a{position:relative;z-index:1;padding:7px 13px;border-radius:999px;font-size:.84rem;text-decoration:none;color:var(--mu);white-space:nowrap}
+#links a.on{color:var(--tx)}
+#pill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:var(--ac2);box-shadow:inset 0 0 0 1px var(--bd)}
+#pct{font-size:.74rem;color:var(--mu);min-width:34px;text-align:center;font-variant-numeric:tabular-nums}
+#th{display:grid;place-items:center;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:var(--tx);cursor:pointer}
+#th:hover{background:var(--ac2)}
+main{max-width:1120px;margin:0 auto;padding:112px 20px 0}
+main>section{padding-top:84px}
+.top{display:grid;gap:18px}
+@media(min-width:900px){.top{grid-template-columns:320px minmax(0,1fr)}}
+#about{display:flex}
+.ab{flex:1;display:flex;flex-direction:column;gap:20px;width:100%}
+.lead{font:400 clamp(1.25rem,2.4vw,1.55rem)/1.5 Georgia,"Iowan Old Style",serif;letter-spacing:-.01em;max-width:34em}
+.sg{margin-top:auto}.sg h3{margin:0}
+.hd{margin-bottom:26px}
+.hd p{margin-top:8px;color:var(--mu)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.cg{grid-template-columns:1fr}
+.card{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:28px;box-shadow:var(--sh);overflow:hidden}
+.card>*{position:relative}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),var(--ac2),transparent 70%)}
+.card:hover::before{opacity:1}
+.ph{width:96px;height:96px;border-radius:28px;overflow:hidden;display:grid;place-items:center;font:400 2rem Georgia,serif;color:#fff;background:radial-gradient(circle at 25% 20%,#a9cdbf,transparent 60%),linear-gradient(145deg,#4d7c6f,#2f5a4e);box-shadow:0 0 0 4px var(--card),0 0 0 5px var(--bd),0 20px 34px -14px rgba(30,41,59,.45)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.st{display:inline-flex;align-items:center;gap:10px;font-size:.88rem;color:var(--mu)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ac);flex:none}
+.tag{font-size:1.05rem}.loc{font-size:.9rem;margin:2px 0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.intro .btn.p{width:100%;justify-content:center}
+.soc{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;font-size:.88rem}
+.soc a{color:var(--mu);text-decoration:none}.soc a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:.92rem;cursor:pointer;text-decoration:none;box-shadow:var(--sh);translate:var(--bx,0px) var(--by,0px)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}
+[data-theme=dark] .btn.p{color:#0b1512}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills span,.id{font-size:.78rem;padding:4px 12px;border-radius:999px;background:var(--ac2);border:1px solid var(--bd)}
+.pills span{color:var(--tx)}
+.pc{cursor:pointer;padding:14px 14px 24px}
+.pc h3,.pc p,.pc .pills{padding:0 8px}
+.pc>p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.thumb{position:relative;width:100%;aspect-ratio:16/10;max-height:160px;border-radius:14px;overflow:hidden;box-shadow:0 10px 22px -12px rgba(30,41,59,.3)}
+.thumb::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(30,41,59,.1);pointer-events:none}
+.thumb.big{aspect-ratio:16/9;max-height:300px}
+.art,.cph,.thumb img{display:block;width:100%;height:100%;object-fit:cover;translate:var(--px,0px) var(--py,0px)}
+.art{position:relative;background:radial-gradient(circle at 18% 25%,var(--a),transparent 58%),radial-gradient(circle at 86% 82%,var(--b),transparent 58%),var(--c)}
+.art::before{content:"";position:absolute;left:15%;right:15%;top:24%;bottom:-10%;border-radius:12px 12px 0 0;box-shadow:0 10px 28px rgba(30,41,59,.12);background:linear-gradient(rgba(30,41,59,.12),rgba(30,41,59,.12)) 14px 14px/38% 6px no-repeat,linear-gradient(rgba(30,41,59,.07),rgba(30,41,59,.07)) 14px 30px/68% 5px no-repeat,linear-gradient(rgba(30,41,59,.07),rgba(30,41,59,.07)) 14px 44px/52% 5px no-repeat,rgba(255,255,255,.62)}
+.mono{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:600 1rem Georgia,serif;background:color-mix(in srgb,var(--t) 15%,transparent);color:color-mix(in srgb,var(--t) 65%,var(--tx));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--t) 28%,transparent),0 8px 16px -8px color-mix(in srgb,var(--t) 50%,transparent)}
+.cc{padding:12px 12px 14px}
+.cc h3,.cc p{padding:0}
+.cc h3{font-size:1rem;line-height:1.25;margin:0}
+.cth{aspect-ratio:1.6/1;max-height:150px}
+.cth img{object-position:top}
+.ci{display:flex;gap:10px;align-items:center;margin-top:12px}
+.ci p{font-size:.82rem;line-height:1.35}
+.cc .mono{width:34px;height:34px;border-radius:11px;font-size:.85rem;flex:none}
+.cc .ft{margin-top:12px;padding:0 2px;flex-wrap:wrap;gap:8px 14px;align-items:flex-end}
+.cc .ft a{margin-left:auto}
+.cc .id{border-radius:10px;line-height:1.45;overflow-wrap:anywhere}
+.mb p{overflow-wrap:anywhere}
+@media(min-width:600px){
+.cc{display:grid;grid-template-columns:minmax(190px,40%) 1fr;column-gap:20px;grid-template-rows:auto 1fr;align-items:stretch;padding:14px}
+.cc .cth{grid-row:1/3;align-self:start;max-height:none;aspect-ratio:1.45/1}
+.cc .ci{margin-top:0;align-self:start}
+.cc .ft{margin-top:10px;align-self:stretch;padding:0;flex-direction:column;align-items:flex-start;justify-content:space-between}
+.cc .ft a{margin-left:0;align-self:flex-end}
+.cc h3{font-size:1.12rem}
+}
+@media(min-width:900px){
+.cg{grid-template-columns:repeat(2,1fr)}
+.cg>:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:minmax(190px,22%) 1fr}
+}
+.cph{--l:color-mix(in srgb,var(--t) 30%,transparent);position:relative;display:block;width:100%;height:100%;font-size:var(--fs,.62rem);background:color-mix(in srgb,var(--t) 10%,var(--card))}
+.cph::before{content:"";position:absolute;inset:.9em;border:1px solid color-mix(in srgb,var(--t) 38%,transparent);border-radius:.5em;background:linear-gradient(var(--l),var(--l)) 50% 66%/60% .35em no-repeat,linear-gradient(var(--l),var(--l)) 50% 78%/46% .35em no-repeat}
+.cph::after{content:"";position:absolute;right:2em;bottom:1.8em;width:2.8em;height:2.8em;border-radius:50%;background:color-mix(in srgb,var(--t) 42%,transparent);box-shadow:0 0 0 .35em color-mix(in srgb,var(--t) 14%,transparent)}
+.cph b{position:absolute;left:14%;right:14%;top:22%;text-align:center;font:400 1.25em/1.25 Georgia,serif;color:color-mix(in srgb,var(--t) 70%,var(--tx))}
+dialog.wide{width:min(980px,calc(100% - 28px))}
+.cbig{border-radius:14px;overflow:hidden;box-shadow:0 12px 28px -14px rgba(30,41,59,.35),inset 0 0 0 1px var(--bd);background:color-mix(in srgb,var(--t) 8%,var(--card))}
+.cbig img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain}
+.cbig .cph{--fs:clamp(.9rem,2.4vw,1.6rem);height:auto;aspect-ratio:1.414/1}
+.ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px}
+.id{font:.74rem ui-monospace,Menlo,monospace}
+.ft a{font-size:.86rem;color:var(--ac);text-decoration:none}
+.ft a:hover{text-decoration:underline}
+footer{margin-top:96px;padding:80px 20px 0;background:var(--card);border-top:1px solid var(--bd);border-radius:40px 40px 0 0;box-shadow:0 -30px 70px -36px rgba(30,41,59,.22);overflow:hidden}
+.fi{max-width:1120px;margin:0 auto;display:grid;gap:56px}
+@media(min-width:820px){.fi{grid-template-columns:1.2fr 1fr}}
+footer h2{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.025em}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:28px}
+.fcols h4{font:600 .9rem system-ui,sans-serif;margin-bottom:10px}
+.fcols a{display:block;width:max-content;padding:3px 0;color:var(--mu);text-decoration:none;font-size:.95rem}
+.fcols a:hover{color:var(--ac);translate:4px 0}
+.wm{margin:64px auto 0;max-width:1120px;font:400 min(11rem,calc(min(100vw - 40px,1120px) / (var(--wl,10) * .55)))/.9 Georgia,serif;letter-spacing:-.04em;text-align:center;color:var(--ac);opacity:.1;user-select:none;white-space:nowrap}
+.fb{max-width:1120px;margin:0 auto;padding:24px 0 32px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;border-top:1px solid var(--bd);color:var(--mu);font-size:.86rem}
+.fb a{text-decoration:none}.fb a:hover{color:var(--ac)}
+#top{position:fixed;right:20px;bottom:24px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--tx);display:grid;place-items:center;cursor:pointer;box-shadow:var(--sh);opacity:0;transform:translateY(18px);pointer-events:none}
+#top.show{opacity:1;transform:none;pointer-events:auto}
+#top:hover{box-shadow:var(--sh2);color:var(--ac)}
+dialog{margin:auto;width:min(620px,calc(100% - 28px));max-height:calc(100% - 28px);overflow:auto;padding:14px;border:1px solid var(--bd);border-radius:24px;background:var(--card);color:var(--tx);box-shadow:0 40px 90px -24px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(17,19,21,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mb{padding:4px 10px 10px}
+#toast{position:fixed;left:50%;bottom:28px;z-index:60;transform:translate(-50%,24px);opacity:0;pointer-events:none;padding:11px 22px;border-radius:999px;background:var(--tx);color:var(--bg);font-size:.9rem;box-shadow:var(--sh2)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){.card{padding:22px}.pc{padding:12px 12px 22px}#links a{padding:7px 10px}#top{right:14px}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.orb{animation:dr 70s ease-in-out infinite alternate}.o2{animation-duration:90s;animation-direction:alternate-reverse}.o3{animation-duration:110s}
+@keyframes dr{to{transform:translate(8vw,6vh) scale(1.12)}}
+.dot{animation:pu 4s ease-out infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 var(--ac)}70%,100%{box-shadow:0 0 0 9px transparent}}
+.js .rv{opacity:0;transform:translateY(28px);filter:blur(6px)}
+.js .rv.in{opacity:1;transform:none;filter:none;transition:opacity 1.5s var(--e) var(--d,0s),transform 1.8s var(--e) var(--d,0s),filter 1.5s var(--e) var(--d,0s),box-shadow 1.1s var(--e)}
+.js .lift.in:hover{transform:translateY(-4px);box-shadow:var(--sh2);transition-duration:1s;transition-delay:0s}
+.btn{transition:transform .9s var(--e),translate .9s var(--e),box-shadow .9s var(--e)}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.card::before{transition:opacity 1s}
+#halo{transition:opacity 1.5s}#ring{transition:transform .8s var(--e),background .8s,opacity 1s}
+#pill{transition:transform .9s var(--e),width .9s var(--e)}
+#bar{transition:transform .2s linear}
+.art,.cph,.thumb img{transition:transform 1.3s var(--e),translate 1.1s var(--e)}
+.pc:hover .art,.pc:hover .cph,.pc:hover img{transform:scale(1.04)}
+.fcols a{transition:color .6s,translate .8s var(--e)}
+#top{transition:opacity .9s var(--e),transform .9s var(--e),box-shadow .6s,color .6s}
+#top.show:hover{transform:translateY(-3px)}
+#toast{transition:opacity .8s var(--e),transform .8s var(--e)}
+dialog[open]{animation:pop .9s var(--e)}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.tt,.tt *{transition:background-color .9s,color .9s,border-color .9s,box-shadow .9s!important}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="orbs" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div>
+<div id="halo" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
+<nav aria-label="Sections">
+<div id="links"><i id="pill"></i></div>
+<span id="pct" aria-hidden="true">0%</span>
+<button id="th" type="button" aria-label="Switch light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18z"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</nav>
+<main>
+<div class="top">
+<aside id="intro" class="card intro rv"></aside>
+<section id="about"></section>
+</div>
+<section id="projects"></section>
+<section id="certifications"></section>
+<section id="experience"></section>
+</main>
+<footer id="contact"></footer>
+<button id="top" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<dialog id="dlg" aria-label="Project preview"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- EDIT YOUR DETAILS HERE: all page content lives in this JSON block -->
+<script type="application/json" id="site-data">
+{
+  "_readme": "Edit the values only. Keep the keys and the quotes. Lists can be any length. Use an empty \"\" to hide an optional value such as an image or a link.",
+
+  "site": {
+    "title": "Sahir Jimmy Punjwani – CEO of Zetatk",
+    "description": "I am a CEO and apart from that i'm a frontend devoloper whose goal is to provide useful tools for devolopers all at one place."
+  },
+
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "journey": "Journey",
+    "contact": "Contact"
+  },
+
+  "profile": {
+    "name": "Sahir Jimmy Punjwani",
+    "initials": "SJP",
+    "role": "CEO of Zetatk and a Frontend Devoloper",
+    "intro": "I’m a frontend developer passionate about building free, practical, and accessible tools that help developers and programmers work smarter. My goal is to simplify coding workflows, boost productivity, and make development sessions faster, easier, and more enjoyable.",
+    "photo": "",
+    "email": "sahir.punjwani@gmail.com",
+    "status": "Always eager to learn, grow, and explore new technologies!"
+  },
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/sahirpunjwani" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/sahir-punjwani" }
+  ],
+
+  "about": {
+    "heading": "About me",
+    "lead": "A hands-on builder passionate about writing clean, error-free code and crafting sharp, precise, and purposeful experiences. Focused on creating useful tools and engaging games that empower developers, programmers, and everyday users.",
+    "text": "My approach revolves around learning by building, keeping things simple and intuitive, understanding how systems work under the hood, and refining every detail until a project feels just right. I strive to turn this mindset into accessible, reliable, and error-free web tools and browser games that anyone can use and enjoy. Beyond coding, I enjoy exploring a variety of interests, from studying chess strategies and going for runs to practicing origami, creating custom 3D models, and experimenting with tabletop game ideas. I'm always curious, always creating, and always eager to learn something new.",
+    "skillsHeading": "Core skills and tools",
+    "skills": ["Leadership", "Web & Software Development", "Game Design & 3D Modeling", "Critical Thinking & Technical Skepticism", "Creative Worldbuilding & Writing", "UI/UX & Aesthetic Iteration"]
+  },
+
+  "projects": {
+    "heading": "Projects",
+    "subheading": "",
+    "items": [
+      {
+        "name": "Stylesite",
+        "summary": "A curated library of modern resources and tools designed to help developers build better, more modern websites.",
+        "details": "A curated library of modern resources and tools designed to help developers build better, more modern websites.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/stylesite",
+        "image": "appshot/stylesite.png"
+      },
+      {
+        "name": "Tryit Suite",
+        "summary": "An open-source collection of interactive try-it tools and code editors, bringing everything developers need to experiment, test, and build—all in one place.",
+        "details": "An open-source collection of interactive try-it tools and code editors, bringing everything developers need to experiment, test, and build—all in one place.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/tryit-suite",
+        "image": "appshot/tryit-suite.png"
+      },
+      {
+        "name": "Devclockify-Js",
+        "summary": "A lightweight, zero-dependency JavaScript clock utility library featuring a stopwatch, countdown timer, alarm, audio controls, and time formatters—all packed into a single file.",
+        "details": "A lightweight, zero-dependency JavaScript clock utility library featuring a stopwatch, countdown timer, alarm, audio controls, and time formatters—all packed into a single file.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/devclockify-js",
+        "image": "appshot/devclockify-js.png"
+      },
+      {
+        "name": "Devchess",
+        "summary": "A fully functional, responsive browser chess game built with HTML, CSS, and JS. Uses Chess.js for strict rule enforcement (castling, en passant, checkmate) and Chessboard.js for a sleek, interactive, and draggable UI.",
+        "details": "This is a fully functional, responsive browser chess game built with HTML, CSS, and JS. Uses Chess.js for strict rule enforcement (castling, en passant, checkmate) and Chessboard.js for a sleek, interactive, and draggable UI..",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/devchess",
+        "image": "appshot/devchess.png"
+      },
+      {
+        "name": "Valify-Js",
+        "summary": "An ultra-lightweight, zero-dependency JavaScript validation library for dates, times, CNIC, phone numbers, strong passwords, and web forms. Optimized for instant CDN use without any build steps.",
+        "details": "This is an ultra-lightweight, zero-dependency JavaScript validation library for dates, times, CNIC, phone numbers, strong passwords, and web forms. Optimized for instant CDN use without any build steps.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/Valifyjs",
+        "image": "appshot/valify-js.png"
+      },
+      {
+        "name": "Shadow Strike",
+        "summary": "You are the ultimate master assassin. Infiltrate a heavily guarded facility, navigate through the shadows, and eliminate guards from behind. But beware—if a guard spots you in their vision cone, it's game over. Use stealth, timing, and precision to clear the area and prove your mastery.",
+        "details": "You are the ultimate master assassin. Infiltrate a heavily guarded facility, navigate through the shadows, and eliminate guards from behind. But beware—if a guard spots you in their vision cone, it's game over. Use stealth, timing, and precision to clear the area and prove your mastery.",
+        "colors": ["#9fc4b5", "#e6d8b9", "#e4ebe5"],
+        "url": "https://sahirpunjwani.github.io/shadow-strike",
+        "image": "appshot/shadow-strike.png"
+      }
+    ]
+  },
+
+  "certifications": {
+    "heading": "Certifications & credentials",
+    "subheading": "Each one can be verified with its issuer.",
+    "items": [
+      { "badge": "1", "name": "Google Workspace Ultimate Course", "issuer": "Udemy", "year": "2021", "credentialId": "UC-395c11f5-99cc-486f-9da8-099976413336", "verifyUrl": "https://ude.my/UC-395c11f5-99cc-486f-9da8-099976413336", "color": "#4d7c6f", "image": "certificates/G-suit.jpg" },
+      { "badge": "2", "name": "Gmail Productivity Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-cc1944ab-ceaf-48f4-a200-78b2535b0a90", "verifyUrl": "https://ude.my/UC-cc1944ab-ceaf-48f4-a200-78b2535b0a90", "color": "#8a7a5c", "image": "certificates/Gmail Productivity Ultimate Course.jpg" },
+      { "badge": "3", "name": "Google Docs Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-92e9ba5c-caec-4e62-986b-adb4f38c1ae1", "verifyUrl": "https://ude.my/UC-92e9ba5c-caec-4e62-986b-adb4f38c1ae1", "color": "#8a7a5c", "image": "certificates/Google Docs.jpg" },
+      { "badge": "4", "name": "Google Drive Ultimate Course", "issuer": "Udemy", "year": "2021","credentialId": "UC-373378e4-510e-49c6-b5d9-fd8e09d1d04b", "verifyUrl": "https://ude.my/UC-373378e4-510e-49c6-b5d9-fd8e09d1d04b", "color": "#8a7a5c", "image": "certificates/Google Drive Ultimate.jpg" },
+      { "badge": "5", "name": "Learn Google Forms", "issuer": "Udemy", "year": "2021","credentialId": "UC-429535bd-10e7-4561-8657-de53687c9508", "verifyUrl": "https://ude.my/UC-429535bd-10e7-4561-8657-de53687c9508", "color": "#8a7a5c", "image": "certificates/Google Forms.jpg" },
+      { "badge": "6", "name": "Foundation Tips to Master Microsoft Powerpoint!", "issuer": "Udemy", "year": "2023","credentialId": "UC-f9db0efc-5bf7-47de-adcd-bea42dadd3df", "verifyUrl": "https://ude.my/UC-f9db0efc-5bf7-47de-adcd-bea42dadd3df", "color": "#8a7a5c", "image": "certificates/Master Microsoft Powerpoint.png" },
+      { "badge": "7", "name": "Microsoft 365 Ultimate Guide", "issuer": "Udemy", "year": "2025","credentialId": "UC-9d50a992-70c4-48d8-a978-0cba084a9802", "verifyUrl": "https://ude.my/UC-9d50a992-70c4-48d8-a978-0cba084a9802", "color": "#8a7a5c", "image": "certificates/Microsoft 365 Ultimate.jpg" },
+      { "badge": "8", "name": "Time Management Master", "issuer": "Udemy", "year": "2022","credentialId": "UC-5f038c53-468f-4a92-884a-7817e8adb806", "verifyUrl": "https://ude.my/UC-5f038c53-468f-4a92-884a-7817e8adb806", "color": "#8a7a5c", "image": "certificates/Time Manegment Mastery.jpg" },
+      { "badge": "9", "name": "The Ultimate Python Guide For Beginners", "issuer": "Udemy", "year": "2023","credentialId": "UC-abdc1041-bf92-49ea-aff4-7717a0dd0a08", "verifyUrl": "https://ude.my/UC-abdc1041-bf92-49ea-aff4-7717a0dd0a08", "color": "#8a7a5c", "image": "certificates/Ultimate Python Beginers.jpg" }
+    ]
+  },
+
+  "journey": {
+    "heading": "Journey",
+    "items": [
+      { "role": "Frontend Devoloper", "company": "Independent", "years": "2019 to 2021", "summary": "New to Coding and Learning and testing projects." },
+      { "role": "Frontend Programmer", "company": "Independent", "years": "2021 to Present", "summary": "Created projects which helped me improve throughout the time." },
+      { "role": "CEO", "company": "Zetatk", "years": "2026 to Present", "summary": "The main goal is to provide free and helpful tools to devolopers and programmers which will make their coding sessions easier, faster and comfortable." }
+    ]
+  },
+
+  "contact": {
+    "heading": "Let’s make something calm.",
+    "text": "Tell me about the project, the people it’s for, and the timeline.",
+    "footerNote": "Built by hand with plain HTML, CSS and JavaScript."
+  }
+}
+</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* Reads the JSON block above, then builds each section with its own function */
+;(async()=>{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let d;
+try{d=JSON.parse($("#site-data").textContent)}catch(_){
+document.body.insertAdjacentHTML("afterbegin",'<p style="padding:140px 24px 24px;margin:auto;max-width:560px;text-align:center">Couldn’t read the details block. Check the JSON inside the <b>site-data</b> script: every key and text value in double quotes, commas between items, and no comma after the last item.</p>');return}
+const P=d.profile||{},E=P.email||"";
+document.title=(d.site||{}).title||"";
+$("meta[name=description]").content=(d.site||{}).description||"";
+const tags=a=>a.map(t=>`<span>${t}</span>`).join("");
+const vis=p=>p.img?`<img src="${p.img}" alt="${p.n} screenshot" loading="lazy">`:`<div class="art" style="--a:${p.c[0]};--b:${p.c[1]};--c:${p.c[2]}"></div>`;
+const cvis=c=>c.img?`<img src="${c.img}" alt="${c.n} certificate" loading="lazy">`:`<div class="cph"><b>${c.n}</b></div>`;
+const DC=["#9fc4b5","#e6d8b9","#e4ebe5"];
+const PR=((d.projects||{}).items||[]).map(x=>({n:esc(x.name),d:esc(x.summary),s:esc(x.details),t:(x.tech||[]).map(esc),c:(x.colors||DC).map(esc),u:esc(x.url),img:esc(x.image)}));
+const CE=((d.certifications||{}).items||[]).map(x=>({m:esc(x.badge||(x.issuer||"?")[0]),n:esc(x.name),o:esc(x.issuer),y:esc(x.year),id:esc(x.credentialId),u:esc(x.verifyUrl),t:esc(x.color||"#4d7c6f"),img:esc(x.image)}));
+const NV=[["about","about"],["projects","projects"],["certifications","certifications"],["experience","journey"],["contact","contact"]];
+const navA=NV.map(([id,k])=>`<a href="#${id}">${esc((d.nav||{})[k]||k[0].toUpperCase()+k.slice(1))}</a>`).join("");
+const lk=(d.links||[]).filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join("");
+const head=s=>`<div class="hd rv"><h2>${esc(s.heading)}</h2>${s.subheading?`<p>${esc(s.subheading)}</p>`:""}</div>`;
+
+function renderNav(){$("#links").insertAdjacentHTML("beforeend",navA)}
+function renderIntro(){$("#intro").innerHTML=`<div class="ph" id="ph">${P.photo?`<img src="${esc(P.photo)}" alt="Portrait of ${esc(P.name)}">`:`<span aria-hidden="true">${esc(P.initials)}</span>`}</div><h1>${esc(P.name)}</h1><p class="tag mu">${esc(P.role)}</p><p>${esc(P.intro)}</p><div class="row"><button class="btn p cp" type="button">Copy email</button></div><div class="soc">${lk}</div>`}
+function renderAbout(){const a=d.about||{};$("#about").innerHTML=`<div class="card ab rv"><h2>${esc(a.heading)}</h2><p class="lead">${esc(a.lead)}</p><p class="mu">${esc(a.text)}</p><div class="sg"><h3>${esc(a.skillsHeading)}</h3><div class="pills">${tags((a.skills||[]).map(esc))}</div></div></div>`}
+function renderProjects(){$("#projects").innerHTML=head(d.projects||{})+`<div class="grid" id="pg">${PR.map((p,i)=>`<article class="card pc lift rv" role="button" tabindex="0" data-i="${i}" aria-label="Open ${p.n} preview"><div class="thumb">${vis(p)}</div><h3>${p.n}</h3><p class="mu">${p.d}</p>${p.t.length?`<div class="pills">${tags(p.t)}</div>`:""}</article>`).join("")}</div>`}
+function renderCerts(){$("#certifications").innerHTML=head(d.certifications||{})+`<div class="grid cg" id="cg">${CE.map((c,i)=>`<article class="card pc cc lift rv" role="button" tabindex="0" data-i="${i}" style="--t:${c.t}" aria-label="View ${c.n} certificate"><div class="thumb cth">${cvis(c)}</div><div class="ci"><div class="mono" aria-hidden="true">${c.m}</div><div><h3>${c.n}</h3><p class="mu">${c.o}, ${c.y}</p></div></div><div class="ft"><span class="id">${c.id}</span><a href="${c.u}" target="_blank" rel="noopener" aria-label="Verify ${c.n}">Verify ↗</a></div></article>`).join("")}</div>`}
+function renderJourney(){const j=d.journey||{};$("#experience").innerHTML=head(j)+`<div class="grid" id="tl">${(j.items||[]).map(x=>`<article class="card lift rv"><span class="id">${esc(x.years)}</span><h3>${esc(x.role)}</h3><p><b>${esc(x.company)}</b></p><p class="mu">${esc(x.summary)}</p></article>`).join("")}</div>`}
+function renderContact(){const c=d.contact||{};$("#contact").innerHTML=`<div class="fi rv"><div><h2>${esc(c.heading)}</h2><p class="mu" style="margin-top:14px">${esc(c.text)}</p><div class="row"><button class="btn p cp" type="button">${esc(E)}</button></div></div><div class="fcols"><div><h4>Explore</h4>${navA.replace(/<a href="#contact">.*?<\/a>/,"")}</div><div><h4>Elsewhere</h4>${lk}</div><div><h4>${P.location?"Based in":"Status"}</h4>${P.location?`<p class="mu" style="font-size:.95rem">${esc(P.location)}</p>`:""}${P.status?`<span class="st" style="margin-top:10px"><i class="dot"></i><span>${esc(P.status)}</span></span>`:""}</div></div></div><div class="wm" aria-hidden="true" style="--wl:${(P.name||"").length}">${esc(P.name)}</div><div class="fb"><span>© <span id="yr"></span> ${esc(P.name)}. ${esc(c.footerNote)}</span><a href="#about">Back to the top ↑</a></div>`}
+[renderNav,renderIntro,renderAbout,renderProjects,renderCerts,renderJourney,renderContact].forEach(f=>f());
+$("#yr").textContent=new Date().getFullYear();
+
+const D=$("#dlg");
+const show=i=>{const p=PR[i];D.className="";D.innerHTML=`<div class="thumb big">${vis(p)}</div><div class="mb"><h3>${p.n}</h3><p class="mu">${p.s}</p>${p.t.length?`<div class="pills">${tags(p.t)}</div>`:""}<div class="row"><a class="btn p" href="${p.u}" target="_blank" rel="noopener">View project ↗</a><button class="btn" type="button" data-x>Close</button></div></div>`;D.showModal()};
+$("#pg").addEventListener("click",e=>{const c=e.target.closest(".pc");if(c)show(+c.dataset.i)});
+$("#pg").addEventListener("keydown",e=>{const c=e.target.closest(".pc");if(c&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(+c.dataset.i)}});
+D.addEventListener("click",e=>{if(e.target===D||e.target.closest("[data-x]"))D.close()});
+
+let tm;
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(tm);tm=setTimeout(()=>t.classList.remove("show"),2400)};
+const copy=async()=>{try{await navigator.clipboard.writeText(E)}catch(_){const a=document.createElement("textarea");a.value=E;document.body.append(a);a.select();try{document.execCommand("copy")}catch(_){}a.remove()}toast("Email copied to clipboard")};
+$$(".cp").forEach(b=>b.addEventListener("click",copy));
+
+const R=document.documentElement;
+$("#th").addEventListener("click",()=>{R.classList.add("tt");const d=R.dataset.theme==="dark"?"light":"dark";R.dataset.theme=d;try{localStorage.setItem("theme",d)}catch(_){}setTimeout(()=>R.classList.remove("tt"),700)});
+
+
+const ids=["about","projects","certifications","experience","contact"],links=$$("#links a"),pill=$("#pill"),L=$("#links");
+let cur=-1;
+const place=i=>{const a=links[i];links.forEach((x,j)=>x.classList.toggle("on",j===i));pill.style.transform=`translateX(${a.offsetLeft}px)`;pill.style.width=a.offsetWidth+"px";L.scrollTo({left:a.offsetLeft-24,behavior:"smooth"})};
+const onScroll=()=>{const m=R.scrollHeight-innerHeight,p=m>0?Math.min(scrollY/m,1):0;$("#bar").style.transform=`scaleX(${p})`;$("#pct").textContent=Math.round(p*100)+"%";let k=0;ids.forEach((id,i)=>{if($("#"+id).getBoundingClientRect().top<innerHeight*.4)k=i});if(p>.99)k=ids.length-1;if(k!==cur){cur=k;place(k)}};
+addEventListener("scroll",onScroll,{passive:true});
+addEventListener("resize",()=>{cur=-1;onScroll()});
+addEventListener("load",()=>{cur=-1;onScroll()});
+onScroll();
+
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const e=x.target;e.classList.add("in");io.unobserve(e);setTimeout(()=>e.style.setProperty("--d","0s"),2600)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+$$(".rv").forEach(e=>{e.style.setProperty("--d",Math.min([...e.parentNode.children].indexOf(e),5)*.14+"s");io.observe(e)});
+
+const tp=$("#top");
+addEventListener("scroll",()=>tp.classList.toggle("show",scrollY>600),{passive:true});
+tp.addEventListener("click",()=>scrollTo({top:0}));
+document.addEventListener("pointermove",e=>{
+const b=e.target.closest&&e.target.closest(".btn");
+if(b){const r=b.getBoundingClientRect();b.style.setProperty("--bx",(e.clientX-r.left-r.width/2)*.2+"px");b.style.setProperty("--by",(e.clientY-r.top-r.height/2)*.3+"px")}
+const c=e.target.closest&&e.target.closest(".pc");
+if(c){const r=c.getBoundingClientRect();c.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*-8+"px");c.style.setProperty("--py",((e.clientY-r.top)/r.height-.5)*-6+"px")}});
+document.addEventListener("pointerout",e=>{const c=e.target.closest&&e.target.closest(".btn,.pc");if(c&&!c.contains(e.relatedTarget))["--bx","--by","--px","--py"].forEach(v=>c.style.setProperty(v,"0px"))});
+if(matchMedia("(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)").matches){
+const H=$("#halo"),G=$("#ring"),O=$$(".orb");
+let mx=innerWidth/2,my=innerHeight/2,hx=mx,hy=my,gx=mx,gy=my;
+addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY;document.body.classList.add("mx");G.classList.toggle("hv",!!(e.target.closest&&e.target.closest("a,button,.pc")))});
+const f=()=>{hx+=(mx-hx)*.05;hy+=(my-hy)*.05;gx+=(mx-gx)*.14;gy+=(my-gy)*.14;
+H.style.translate=`${hx-250}px ${hy-250}px`;G.style.translate=`${gx-16}px ${gy-16}px`;
+const a=mx/innerWidth-.5,b=my/innerHeight-.5;
+O.forEach((o,i)=>o.style.translate=`${a*-(30+i*20)}px ${b*-(30+i*20)}px`);
+requestAnimationFrame(f)};
+f()}
+
+const showC=i=>{const c=CE[i];D.className="wide";D.innerHTML=`<div class="cbig" style="--t:${c.t}">${cvis(c)}</div><div class="mb"><h3>${c.n}</h3><p class="mu">${c.o}, ${c.y}. ${c.id}</p><div class="row"><a class="btn p" href="${c.u}" target="_blank" rel="noopener">Verify credential ↗</a>${c.img?`<a class="btn" href="${c.img}" target="_blank" rel="noopener">Open full image ↗</a>`:""}<button class="btn" type="button" data-x>Close</button></div></div>`;D.showModal()};
+$("#cg").addEventListener("click",e=>{const c=e.target.closest(".cc");if(c&&!e.target.closest("a"))showC(+c.dataset.i)});
+$("#cg").addEventListener("keydown",e=>{const c=e.target.closest(".cc");if(c&&e.target===c&&(e.key==="Enter"||e.key===" ")){e.preventDefault();showC(+c.dataset.i)}});
+})();
+</script>
+</body>
+</html>
